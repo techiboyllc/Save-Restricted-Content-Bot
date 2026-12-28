@@ -6,9 +6,9 @@ Promotional site for [@SaveRestrictedContentaBot](https://t.me/SaveRestrictedCon
 
 1. Put everything in this folder at the root of the repository, including `.nojekyll`.
 2. In the repository, open Settings, then Pages. Choose "Deploy from a branch", your main branch and the `/ (root)` folder.
-3. The site appears at https://techiboyllc.github.io/Save-Restricted-Content-Bot/ after a minute or two.
+3. Under Custom domain, enter `bot.bromancehub.com`. Its DNS needs a CNAME record named `bot` that points to `techiboyllc.github.io`. GitHub adds a `CNAME` file to the repository; keep it.
 
-If you move to another address or a custom domain, replace `https://techiboyllc.github.io/Save-Restricted-Content-Bot/` in `index.html` and `sitemap.xml`, and the home link in `404.html`.
+The site is served at https://bot.bromancehub.com/. If you move to another address, replace `https://bot.bromancehub.com/` in `index.html`, `sitemap.xml` and `robots.txt`.
 
 ## Where to change things
 
