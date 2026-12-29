@@ -18,6 +18,7 @@ The site is served at https://bot.bromancehub.com/. If you move to another addre
 | Features | `index.html`, section `id="features"` |
 | Questions | `index.html`, section `id="faq"`, and the same text in the `application/ld+json` block |
 | Restrict Saving Content guide | `restrict-saving-content/index.html`, styled by `css/guide.css`. Add any new page to `sitemap.xml`. |
+| Monthly user count | `index.html`, the `<small>` line under the first button. Telegram shows the current number on the bot's profile; round it down and update the month. |
 | Support contacts | `index.html`, section `id="support"` |
 | Colours and type | the `:root` block at the top of `css/site.css` |
 | 3D padlock scene | `js/scene.js` |
