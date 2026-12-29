@@ -17,6 +17,7 @@ The site is served at https://bot.bromancehub.com/. If you move to another addre
 | Prices and plans | `index.html`, section `id="pricing"`. Also update the prices in the `application/ld+json` block near the top, which search engines read. |
 | Features | `index.html`, section `id="features"` |
 | Questions | `index.html`, section `id="faq"`, and the same text in the `application/ld+json` block |
+| Restrict Saving Content guide | `restrict-saving-content/index.html`, styled by `css/guide.css`. Add any new page to `sitemap.xml`. |
 | Support contacts | `index.html`, section `id="support"` |
 | Colours and type | the `:root` block at the top of `css/site.css` |
 | 3D padlock scene | `js/scene.js` |
