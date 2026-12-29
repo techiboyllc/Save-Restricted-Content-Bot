@@ -24,6 +24,14 @@ The site is served at https://bot.bromancehub.com/. If you move to another addre
 | 3D padlock scene | `js/scene.js` |
 | Drawings on the cards and phone | `js/art.js` |
 
+## Tell Bing about changes
+
+`39a8fe3a5c06af8bf1bb834e558808bf.txt` is the IndexNow key. It is public by design; keep it at the root. After changing a page, open this address in a browser, with the changed page as `url`:
+
+`https://www.bing.com/indexnow?url=https://bot.bromancehub.com/&key=39a8fe3a5c06af8bf1bb834e558808bf`
+
+Google does not use IndexNow. Use Request indexing in Search Console instead.
+
 ## Preview locally
 
 The scripts are JavaScript modules, so opening `index.html` by double-clicking shows a still picture instead of the 3D scene. Run a small server instead: `python3 -m http.server`, then open http://localhost:8000.
